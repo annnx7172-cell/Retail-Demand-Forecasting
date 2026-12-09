@@ -16,8 +16,8 @@
   <a href="https://retail-demand-forecasting-inventory-1.onrender.com/docs">
     <img src="https://img.shields.io/badge/API%20Docs-FastAPI-009688?logo=fastapi&logoColor=white" alt="API Docs">
   </a>
-  <a href="https://github.com/Alif1642/retail-demand-forecasting-inventory/actions/workflows/ci.yml">
-    <img src="https://github.com/Alif1642/retail-demand-forecasting-inventory/actions/workflows/ci.yml/badge.svg" alt="CI">
+  <a href="https://github.com/annnx7172-cell/Retail-Demand-Forecasting/actions/workflows/ci.yml">
+    <img src="https://github.com/annnx7172-cell/Retail-Demand-Forecasting/actions/workflows/ci.yml/badge.svg" alt="CI">
   </a>
   <img src="https://img.shields.io/badge/Python-3.13-blue" alt="Python">
   <img src="https://img.shields.io/badge/Forecasting-LightGBM-brightgreen" alt="LightGBM">
@@ -680,8 +680,8 @@ http://localhost:8501
 ### 1. Clone
 
 ```powershell
-git clone https://github.com/Alif1642/retail-demand-forecasting-inventory.git
-cd retail-demand-forecasting-inventory
+git clone https://github.com/annnx7172-cell/Retail-Demand-Forecasting.git
+cd Retail-Demand-Forecasting
 ```
 
 ### 2. Create Environment

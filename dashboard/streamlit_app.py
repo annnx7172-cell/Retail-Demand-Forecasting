@@ -31,8 +31,9 @@ st.set_page_config(
 )
 
 DEFAULT_API_URL = (
-    "https://retail-demand-forecasting-inventory-1.onrender.com"
+    "https://retail-demand-forecasting-api-eexp.onrender.com"
 )
+
 
 
 def get_api_base_url() -> str:
